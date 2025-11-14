@@ -79,6 +79,8 @@ gcc main.c -L. -lftprintf
 
 ---
 
+PS: utilisation de libft obligatoire pour que cela marche !
+
 ## 👤 Auteur
 
 **Gabriel Benetrix**
